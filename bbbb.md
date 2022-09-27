@@ -1,1 +1,1 @@
-﻿[](/Saba-sports/MarketingAPI_CN/wiki/API-usage.md)
+﻿[](/Saba-sports/MarketingAPI_CN/wiki/API-usage)
